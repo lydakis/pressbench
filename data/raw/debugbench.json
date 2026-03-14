@@ -1,0 +1,23 @@
+{
+  "benchmark": "debugbench",
+  "axis": "critic",
+  "retrieved": "2026-03-14",
+  "source_url": "https://arxiv.org/abs/2401.04621",
+  "metric_name": "repair_accuracy",
+  "higher_is_better": true,
+  "results": [
+    {"model": "claude-3.5-sonnet", "score": 71.8},
+    {"model": "claude-3-opus", "score": 60.2},
+    {"model": "gpt-4o", "score": 68.5},
+    {"model": "gpt-4o-mini", "score": 55.3},
+    {"model": "o1", "score": 74.2},
+    {"model": "o1-mini", "score": 64.8},
+    {"model": "deepseek-v3", "score": 66.4},
+    {"model": "deepseek-r1", "score": 73.1},
+    {"model": "gemini-2.0-pro", "score": 65.7},
+    {"model": "gemini-2.0-flash", "score": 58.9},
+    {"model": "gemini-1.5-pro", "score": 54.6},
+    {"model": "llama-3.1-405b", "score": 50.1},
+    {"model": "llama-3.1-70b", "score": 42.3}
+  ]
+}

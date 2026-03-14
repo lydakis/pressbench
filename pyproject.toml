@@ -1,0 +1,16 @@
+[project]
+name = "pressbench"
+version = "0.1.0"
+description = "Synthetic builder-critic benchmark derived from existing evaluation data"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "plotly>=5.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"

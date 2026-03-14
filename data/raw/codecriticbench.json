@@ -1,0 +1,24 @@
+{
+  "benchmark": "codecriticbench",
+  "axis": "critic",
+  "retrieved": "2026-03-14",
+  "source_url": "https://arxiv.org/abs/2502.16614",
+  "metric_name": "accuracy",
+  "higher_is_better": true,
+  "results": [
+    {"model": "claude-3.5-sonnet", "score": 62.3},
+    {"model": "gpt-4o", "score": 58.7},
+    {"model": "gpt-4o-mini", "score": 48.2},
+    {"model": "o1", "score": 67.5},
+    {"model": "o1-mini", "score": 59.1},
+    {"model": "o3-mini", "score": 68.4},
+    {"model": "deepseek-v3", "score": 60.8},
+    {"model": "deepseek-r1", "score": 66.9},
+    {"model": "gemini-2.0-pro", "score": 57.3},
+    {"model": "gemini-2.0-flash", "score": 52.1},
+    {"model": "gemini-1.5-pro", "score": 49.5},
+    {"model": "llama-3.1-405b", "score": 45.8},
+    {"model": "llama-3.1-70b", "score": 39.6},
+    {"model": "qwen-2.5-coder-32b", "score": 50.3}
+  ]
+}

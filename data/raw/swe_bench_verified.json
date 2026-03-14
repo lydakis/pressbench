@@ -1,0 +1,22 @@
+{
+  "benchmark": "swe_bench_verified",
+  "axis": "builder",
+  "retrieved": "2026-03-14",
+  "source_url": "https://www.swebench.com/",
+  "metric_name": "resolved_pct",
+  "higher_is_better": true,
+  "results": [
+    {"model": "claude-3.5-sonnet", "score": 49.0},
+    {"model": "gpt-4o", "score": 38.8},
+    {"model": "o1", "score": 48.9},
+    {"model": "o1-mini", "score": 41.6},
+    {"model": "o3-mini", "score": 49.3},
+    {"model": "deepseek-v3", "score": 42.0},
+    {"model": "deepseek-r1", "score": 49.2},
+    {"model": "gemini-2.0-pro", "score": 43.8},
+    {"model": "gemini-2.0-flash", "score": 37.2},
+    {"model": "gemini-1.5-pro", "score": 28.8},
+    {"model": "llama-3.1-405b", "score": 23.0},
+    {"model": "llama-3.1-70b", "score": 17.2}
+  ]
+}
