@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/normalized/
+data/computed/
+data/output/
+*.egg-info/
